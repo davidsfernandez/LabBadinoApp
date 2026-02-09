@@ -1,59 +1,39 @@
 # Roadmap de Desarrollo - Laboratorio Veterinario Badino
 
 ## 0. Análisis y Arquitectura
-- **Tecnología:** ASP.NET Core 8 (Razor Pages)
-- **Base de Datos:** MySQL 8.4 (Docker)
-- **ORM:** Entity Framework Core
-- **Estilo:** Bootstrap 5 (Medical Dashboard Look)
-- **Autenticación:** Cookie Auth simple (Tabla Usuario propia)
+- [x] **Tecnología:** ASP.NET Core 8 (Razor Pages)
+- [x] **Base de Datos:** MySQL 8.4 (Docker)
+- [x] **ORM:** Entity Framework Core
+- [x] **Estilo:** Bootstrap 5 (Medical Dashboard Look)
+- [x] **Autenticación:** Cookie Auth simple (Tabla Usuario propia)
+- [x] **Definición de MVP:** Ver `MVP_DEFINITION.md`
 
-## 1. Fase de Infraestructura y Datos
+## 1. Fase de Infraestructura y Datos (EN PROGRESO)
 - [ ] **Configuración de Base de Datos**
-    - Crear `docker-compose.yml` para MySQL.
-    - Configurar `appsettings.json` con Connection String.
+    - [x] Crear `docker-compose.yml` para MySQL.
+    - [ ] Configurar `appsettings.json` con Connection String (Actualizar credenciales).
 - [ ] **Definición del Dominio (Entidades)**
-    - Creación de modelos: `Usuario`, `Rol` (Enum), `Clinica`, `Paciente`, `SolicitudRetiro`, `Muestra`.
-    - Configuración de `AppDbContext` y relaciones (EF Core).
-    - Ejecutar Migraciones iniciales.
+    - [ ] Crear Modelos: `Usuario`, `Rol`, `Clinica`, `Paciente`, `SolicitudRetiro`, `Estudio`.
+    - [ ] Configurar `AppDbContext`.
+    - [ ] Ejecutar Migraciones.
 
 ## 2. Fase de Autenticación y Seguridad
 - [ ] **Sistema de Login**
-    - Crear página de Login.
-    - Implementar lógica de autenticación con `HttpContext.SignInAsync`.
-    - Configurar políticas de autorización (Roles: Admin, Clinica, Logistica).
-    - **Seed Data:** Crear usuarios iniciales para pruebas (Admin, Vet, Chofer).
+    - [ ] Servicio de Usuarios (Seed Data).
+    - [ ] Página de Login (Diseño limpio).
+    - [ ] Lógica de Auth (Cookies).
 
-## 3. Módulo de Logística (Prioridad Alta)
-- [ ] **Solicitud de Retiros (Portal Clínica)**
-    - Formulario para solicitar retiro (Urgencia, Franja Horaria, Tipo Muestra).
-- [ ] **Gestión de Retiros (Admin/Chofer)**
-    - Listado de solicitudes pendientes.
-    - Acción para marcar como "Recolectado".
-    - Visualización de historial de logística.
+## 3. Fase UI Base (Look & Feel)
+- [ ] **Layout Principal**
+    - [ ] Sidebar Navigation (Responsive).
+    - [ ] Navbar Superior.
+    - [ ] Integración de Bootstrap Icons.
+    - [ ] Archivo `site.css` con variables CSS personalizadas.
 
-## 4. Módulo de Pacientes y Muestras (Core Lab)
-- [ ] **Gestión de Clínicas (Admin)**
-    - CRUD de Clínicas Veterinarias.
-- [ ] **Gestión de Pacientes**
-    - Alta de pacientes (desde Clínica o Lab).
-    - Historial de pacientes.
-- [ ] **Gestión de Muestras**
-    - Ingreso de muestras (Recepción).
-    - Seguimiento de estados (Ingresada -> En Proceso -> Finalizada).
+## 4. Módulo de Logística (MVP Core)
+- [ ] **Solicitud (Vet):** Formulario de alta de retiro.
+- [ ] **Listado (Chofer/Admin):** Grilla de pendientes con acciones.
 
-## 5. Módulo de Resultados e Informes
-- [ ] **Carga de Resultados (Lab)**
-    - Formulario para ingresar resultados o adjuntar archivos.
-    - Generación de PDF (o simulación para MVP).
-- [ ] **Consulta de Resultados (Portal Clínica)**
-    - Visualización de estudios finalizados.
-    - Descarga de informes.
-
-## 6. UI/UX y Refinamiento Visual
-- [ ] **Diseño General**
-    - Implementar Layout con Sidebar/Navbar profesional.
-    - Aplicar estilos Bootstrap 5 (Cards, Shadows, Badges).
-- [ ] **Dashboards por Rol**
-    - **Admin:** Resumen global.
-    - **Clínica:** Mis solicitudes y resultados recientes.
-    - **Logística:** Ruta del día.
+## 5. Módulo de Resultados (MVP Core)
+- [ ] **Gestión Pacientes/Estudios:** Tablas básicas.
+- [ ] **Subida/Descarga:** Simulación de manejo de archivos.

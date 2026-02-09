@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LabBadinoApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5304647e0e4a60af2e9ac5623afc03295b7c632d")]
 [assembly: System.Reflection.AssemblyProductAttribute("LabBadinoApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LabBadinoApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
